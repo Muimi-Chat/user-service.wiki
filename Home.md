@@ -5,4 +5,5 @@
 # Build and Run
 
 1. Clone the project locally.
-2. `docker-compose up --build`
+2. Copy `.env.example` into `.env`, and change environment variables accordingly.
+3. `docker-compose up --build`.
